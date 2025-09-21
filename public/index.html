@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Quiz dos Escudos ⚽</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="client.js" defer></script>
+</head>
+<body>
+  <main class="card">
+    <h1>Quiz dos Escudos</h1>
+
+    <section id="jogo">
+      <div id="escudoWrapper">
+        <img id="escudo" src="" alt="Escudo aparecerá aqui" />
+      </div>
+
+      <div id="respostaArea">
+        <input id="nomeJogador" type="text" placeholder="Seu nome (opcional)" />
+        <button id="setNomeBtn">Definir nome</button>
+
+        <div class="separador"></div>
+
+        <input id="resposta" type="text" placeholder="Digite o nome do time" />
+        <button id="enviar">Enviar</button>
+      </div>
+
+      <div id="feedback" aria-live="polite"></div>
+    </section>
+
+    <aside id="rankingArea">
+      <h2>Ranking</h2>
+      <ul id="ranking"></ul>
+    </aside>
+
+    <footer>
+      <small>Dica: Normalize acentos e maiúsculas — o sistema faz isso automaticamente.</small>
+    </footer>
+  </main>
+</body>
+</html>
